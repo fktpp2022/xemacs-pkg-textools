@@ -1,0 +1,66 @@
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.17 released.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.16 released.
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .cvsignore: Remove.
+	* .hgignore: New file.
+
+2003-10-31  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.15 released.
+
+2003-03-09  Ben Wing  <ben@xemacs.org>
+
+	* Makefile:
+	Delete explicit compile:: and binkit: rules.
+
+2003-01-13  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.14 released.
+
+2003-01-06  Ville Skyttä  <scop@xemacs.org>
+
+	* bibtex.el: Make auto-mode-alist modifications autoload-only.
+
+2002-11-29  Ben Wing  <ben@xemacs.org>
+
+	* .cvsignore: Remove files now handled automatically by CVS.
+	* Makefile: Use `compile' instead of hard-coded `all'.
+
+2002-10-15  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (srckit): Remove.
+
+2002-10-07  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.13 released.
+
+2002-09-30  Ville Skyttä  <scop@xemacs.org>
+
+	* bibtex.el: Add autoloaded auto-mode-alist association.
+
+2000-10-05  Martin Buchholz  <martin@xemacs.org>
+
+	* *: Mega typo fix.
+
+1998-04-29  SL Baur  <steve@altair.xemacs.org>
+
+	* bib-mode.el (bib-mode): Autoload.
+
+1998-02-17  SL Baur  <steve@altair.xemacs.org>
+
+	* Synch with new bibtex.el.
+
+1998-02-09  SL Baur  <steve@altair.xemacs.org>
+
+	* Remove reftex.el (now in its own package).
+
+1998-01-12  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile (CATEGORY): Created.
